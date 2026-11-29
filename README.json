@@ -780,7 +780,7 @@
             "id": 125524643,
             "language": "PowerShell",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:47:14Z",
+            "last_commit": "2026-11-29T17:51:38Z",
             "open_issues": 48,
             "owner": "Sitecore",
             "repo": "docker-images",
@@ -6263,7 +6263,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:21:44.702Z",
+    "last_updated": "2026-11-29T18:49:22.495Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome lists of useful Sitecore tools, extensions and GitHub repositories ",
